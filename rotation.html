@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #blink {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            from {
+                color: red;
+            }
+
+            to {
+                color: blue;
+            }
+        }
+
+        .rotate {
+            width: 48px;
+            height: 48px;
+            border: 5px solid grey;
+            border-bottom-color: blue;
+            border-radius: 50%;
+            display: inline-block;
+            animation: rotation 1s linear infinite;
+        }
+
+        @keyframes rotation {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .ball {
+            width: 10px;
+            height: 10px;
+            display: inline-block;
+            background: black;
+            border: solid black 2px;
+            border-radius: 50%;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            from {
+                transform: 10px;
+            }
+
+            to {
+                transform: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Task 1</h2>
+    <h2 id="blink">Loading...</h2>
+    <h2>Task 2</h2>
+    <span class="rotate"></span>
+    <h2>Task 3</h2>
+    <div class="ball"></div>
+    <div class="ball"></div>
+    <div class="ball"></div>
+</body>
+
+</html>
